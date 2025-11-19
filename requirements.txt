@@ -1,0 +1,10 @@
+pytest
+behave
+rich
+inquirer
+
+#pip install -r requirements.txt
+
+#python main.py (Para rodar o main)
+#pytest (Para rodar os testes TDD)
+#behave (Para roar os testes BDD)
